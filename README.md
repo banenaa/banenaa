@@ -11,7 +11,7 @@ down next to the code.
 
 ---
 
-**[playwright-run-dashboard](https://github.com/surakiartysk/playwright-run-dashboard)** · [live](https://runs.testbydesign.dev)
+**[playwright-run-dashboard](https://github.com/roasted-banana/playwright-run-dashboard)** · [live](https://runs.testbydesign.dev)
 
 Self-service test running: pick a slice, press Run, get a link to the report.
 The interesting part is not the Run button — it is who may run what against
@@ -21,7 +21,7 @@ can be public, and signing in as it is one button.
 
 React · Cloudflare Workers · D1 · R2
 
-**[playwright-api-automation-patterns](https://github.com/surakiartysk/playwright-api-automation-patterns)**
+**[playwright-api-automation-patterns](https://github.com/roasted-banana/playwright-api-automation-patterns)**
 
 The same API suite built twice against one contract — one functional, one
 class-first — so the approaches can be read side by side. 111 tests each,
@@ -32,7 +32,7 @@ centralising assertions, not of either style.
 
 Playwright · TypeScript · Allure
 
-**[playwright-ui-automation-patterns](https://github.com/surakiartysk/playwright-ui-automation-patterns)**
+**[playwright-ui-automation-patterns](https://github.com/roasted-banana/playwright-ui-automation-patterns)**
 
 The same question asked of browser tests. "Use page objects" is where most UI
 advice stops and it settles nothing — it says nothing about where the knowledge
@@ -44,7 +44,7 @@ mutation testing, not the way the suite was organised.
 
 Playwright · TypeScript · Allure
 
-**[paygate-sandbox](https://github.com/surakiartysk/paygate-sandbox)** · [live](https://paygate-sandbox.vercel.app)
+**[paygate-sandbox](https://github.com/roasted-banana/paygate-sandbox)** · [live](https://paygate-sandbox.vercel.app)
 
 A sandbox that emulates the 2C2P and Omise payment APIs, so an integration can
 be tested against the responses a real staging environment will not produce on

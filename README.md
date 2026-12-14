@@ -12,4 +12,4 @@ Everything lives on **[testbydesign.dev](https://testbydesign.dev)**, with the r
 
 Favourite finding: removing the status-code check from a shared assertion helper left every test passing — in both styles.
 
-[LinkedIn](https://www.linkedin.com/in/surakiartysk/) · [Email](mailto:surakiart.ysk@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/surakiartysk/)

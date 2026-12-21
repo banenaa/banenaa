@@ -1,4 +1,4 @@
-SDET. I build the tooling around testing — who can run what, where the result goes,
+QA engineer / SDET. I build the tooling around testing — who can run what, where the result goes,
 and how you reproduce a failure later.
 
 Everything lives on **[testbydesign.dev](https://testbydesign.dev)**, with the reasoning written next to the code.
